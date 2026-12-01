@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">DumbLock</string>
+    <string name="accessibility_service_label">DumbLock - Centinela de Bloqueo</string>
+    <string name="accessibility_service_desc">Supervisa la apertura de aplicaciones para garantizar el modo de concentración estricto y permitir solo llamadas y SMS.</string>
+    <string name="title_focus_mode">📵 Modo Dumbphone Activo</string>
+    <string name="subtitle_focus_mode">Solo llamadas y mensajes nativos permitidos.</string>
+    <string name="btn_call">📞 Teléfono</string>
+    <string name="btn_sms">✉️ Mensajes</string>
+    <string name="btn_sos">🚨 SOS (911)</string>
+    <string name="notification_title">DumbLock Activo</string>
+    <string name="notification_content">Tiempo restante: %s</string>
+</resources>

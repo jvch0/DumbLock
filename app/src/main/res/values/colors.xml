@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_oled">#000000</color>
+    <color name="surface_dark">#121212</color>
+    <color name="surface_card">#1E1E1E</color>
+    <color name="white_pure">#FFFFFF</color>
+    <color name="text_secondary">#9E9E9E</color>
+    <color name="accent_blue">#2563EB</color>
+    <color name="sos_red">#DC2626</color>
+</resources>

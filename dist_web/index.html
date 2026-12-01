@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DumbLock - Bloqueador Android Universal</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: #0b0f19;
+            color: #f3f4f6;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            padding: 24px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .container {
+            width: 100%;
+            max-width: 480px;
+            background: #111827;
+            border: 1px solid #1f2937;
+            border-radius: 20px;
+            padding: 28px 20px;
+            text-align: center;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+        }
+        .icon { font-size: 52px; margin-bottom: 12px; }
+        h1 { font-size: 24px; font-weight: 800; color: #ffffff; margin-bottom: 6px; }
+        .tag {
+            display: inline-block;
+            background: #1e3a8a;
+            color: #93c5fd;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 4px 10px;
+            border-radius: 9999px;
+            margin-bottom: 16px;
+            letter-spacing: 0.5px;
+        }
+        p { color: #9ca3af; font-size: 14px; line-height: 1.5; margin-bottom: 24px; }
+        .btn-download {
+            display: block;
+            width: 100%;
+            background: #2563eb;
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 16px;
+            text-decoration: none;
+            padding: 16px 20px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(37,99,235,0.4);
+            margin-bottom: 24px;
+            transition: background 0.2s;
+        }
+        .btn-download:active { background: #1d4ed8; }
+        .steps {
+            text-align: left;
+            background: #1f2937;
+            border-radius: 14px;
+            padding: 18px 16px;
+            margin-top: 10px;
+        }
+        .steps h2 {
+            font-size: 13px;
+            font-weight: 700;
+            color: #60a5fa;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 12px;
+        }
+        .step-item {
+            display: flex;
+            margin-bottom: 12px;
+            font-size: 13px;
+            line-height: 1.4;
+            color: #d1d5db;
+        }
+        .step-item:last-child { margin-bottom: 0; }
+        .step-num {
+            background: #374151;
+            color: #93c5fd;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: bold;
+            flex-shrink: 0;
+            margin-right: 10px;
+            margin-top: 2px;
+        }
+        .warning {
+            background: #2d2010;
+            border: 1px solid #78350f;
+            color: #fde68a;
+            border-radius: 10px;
+            padding: 12px;
+            margin-top: 20px;
+            font-size: 12px;
+            line-height: 1.4;
+            text-align: left;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon">📵</div>
+        <h1>DumbLock</h1>
+        <span class="tag">ANDROID 8+ UNIVERSAL · APK</span>
+        <p>Modo de concentración estricto. Inutiliza apps distractoras dejando activas únicamente las llamadas y SMS nativos en cualquier teléfono Android.</p>
+
+        <a href="DumbLock.apk" class="btn-download" download>
+            📥 Descargar DumbLock.apk
+        </a>
+
+        <div class="steps">
+            <h2>Pasos tras descargar:</h2>
+            <div class="step-item">
+                <div class="step-num">1</div>
+                <div>Abre el archivo descargado y presiona <b>Instalar</b>. Si el sistema te avisa de fuente desconocida, selecciona <b>Permitir</b>.</div>
+            </div>
+            <div class="step-item">
+                <div class="step-num">2</div>
+                <div><b>Android 13 o superior:</b> Si al intentar activar Accesibilidad aparece bloqueada ("Ajustes restringidos"), usa el botón amarillo dentro de la app (o ve a <i>Ajustes &gt; Apps &gt; DumbLock &gt; ⋮ &gt; Permitir ajustes restringidos</i>).</div>
+            </div>
+            <div class="step-item">
+                <div class="step-num">3</div>
+                <div>Abre <b>DumbLock</b>, concede <b>Accesibilidad</b>, <b>Superposición</b> y protección de <b>Batería</b>, elige tu tiempo y presiona <b>Activar Bloqueo Estricto</b>.</div>
+            </div>
+        </div>
+
+        <div class="warning">
+            ⚠️ <b>Aviso Plan A:</b> Durante la sesión activa no hay botón de cancelar. Solo podrás usar Teléfono nativo, Mensajes SMS nativos y llamadas 911 de auxilio.
+        </div>
+    </div>
+</body>
+</html>
